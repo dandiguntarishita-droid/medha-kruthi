@@ -1,0 +1,43 @@
+
+@keyframes floating {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+@keyframes blueGlow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(0, 119, 255, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 35px rgba(0, 217, 255, 0.5);
+  }
+}
+
+@keyframes lightPulse {
+  0%, 100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.hero-label svg {
+  animation: lightPulse 2s infinite;
+}
+
+.brand-mark {
+  animation: blueGlow 4s infinite;
+}
+
+.primary-btn {
+  animation: blueGlow 4s infinite;
+}
+
+html {
+  scroll-behavior: smooth;
+}
