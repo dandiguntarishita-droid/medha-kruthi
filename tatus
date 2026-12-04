@@ -1,0 +1,29 @@
+ package-lock.json                                  |  152 [32m++[m[31m-[m
+ package.json                                       |    3 [32m+[m[31m-[m
+ public/images/medha-kruthi-intro.jpeg              |  Bin [31m0[m -> [32m276503[m bytes
+ server/index.js                                    |  162 [32m+[m[31m--[m
+ src/App.jsx                                        |    7 [32m+[m[31m-[m
+ src/components/AutoSlider.jsx                      |  205 [32m+++[m[31m-[m
+ src/components/FloatingWhatsApp.jsx                |   24 [32m+[m[31m-[m
+ src/components/Intro.jsx                           |   82 [32m+[m[31m-[m
+ src/components/VoiceAssistant.jsx                  |  394 [31m------[m
+ src/lib/supabase.js                                |   14 [32m+[m
+ src/sections/Divisions.jsx                         |  299 [32m+++[m[31m--[m
+ src/sections/Projects.jsx                          |   97 [32m+[m[31m-[m
+ src/sections/Reviews.jsx                           |  235 [32m++++[m
+ src/sections/Services.jsx                          |  190 [32m++[m[31m-[m
+ src/styles/Reviews.css                             |  203 [32m+++[m
+ src/styles/global.css                              | 1291 [32m+++++++++++++++++[m[31m---[m
+ supabase/.temp/cli-latest                          |    1 [32m+[m
+ supabase/.temp/gotrue-version                      |    1 [32m+[m
+ supabase/.temp/linked-project.json                 |    1 [32m+[m
+ supabase/.temp/pooler-url                          |    1 [32m+[m
+ supabase/.temp/postgres-version                    |    1 [32m+[m
+ supabase/.temp/project-ref                         |    1 [32m+[m
+ supabase/.temp/rest-version                        |    1 [32m+[m
+ supabase/.temp/storage-migration                   |    1 [32m+[m
+ supabase/.temp/storage-version                     |    1 [32m+[m
+ .../20261204171458_create_client_reviews.sql       |   31 [32m+[m
+ ...20261204173241_create_review_images_storage.sql |   41 [32m+[m
+ vite.config.js                                     |    8 [32m+[m[31m-[m
+ 28 files changed, 2507 insertions(+), 940 deletions(-)

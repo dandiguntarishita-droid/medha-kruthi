@@ -26,4 +26,4 @@ dist-ssr
 .env.*
 !.env.example
 node_modules
-dist
+distsupabase/.temp/

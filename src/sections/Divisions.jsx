@@ -1,168 +1,265 @@
 
-import { motion } from "framer-motion";
-import AutoSlider from "../components/AutoSlider";
 import {
-  Home,
+  UserRound,
   Store,
-  ShoppingCart,
+  ShoppingBag,
   Cpu,
   Factory,
   Lightbulb,
-  ArrowUpRight
+  ArrowUpRight,
 } from "lucide-react";
+
+import AutoSlider from "../components/AutoSlider";
 
 const divisions = [
   {
     number: "01",
-    icon: Home,
     title: "Individual Solutions",
-    tag: "PERSONAL TECHNOLOGY",
+    subtitle: "Technology for Everyday Needs",
     description:
-      "Smart home technologies, personal automation and innovative solutions for everyday life.",
+      "Personalized digital and technology solutions designed to solve individual problems and simplify everyday activities.",
+    icon: UserRound,
     image:
-      "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1100&q=85"
+      "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=85",
+    points: [
+      "Personal websites and portfolios",
+      "Digital tools and applications",
+      "Personal automation solutions",
+    ],
   },
   {
     number: "02",
-    icon: Store,
     title: "Small Business Solutions",
-    tag: "BUSINESS TECHNOLOGY",
+    subtitle: "Helping Businesses Grow",
     description:
-      "Digital tools, business websites, software and intelligent workspace solutions.",
+      "Practical digital solutions that help startups, entrepreneurs and small businesses build their presence and improve operations.",
+    icon: Store,
     image:
-      "https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1100&q=85"
+      "https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1000&q=85",
+    points: [
+      "Business websites and applications",
+      "Branding and digital presence",
+      "Business process automation",
+    ],
   },
   {
     number: "03",
-    icon: ShoppingCart,
     title: "Retail & Commercial Solutions",
-    tag: "SMART COMMERCE",
+    subtitle: "Smarter Retail Experiences",
     description:
-      "Smart billing, retail automation and modern commercial technology solutions.",
+      "Technology-driven solutions for shops, supermarkets, retailers and commercial establishments.",
+    icon: ShoppingBag,
     image:
-      "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1100&q=85"
+      "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=85",
+    points: [
+      "Billing and inventory systems",
+      "Retail management solutions",
+      "Customer and order management",
+    ],
   },
   {
     number: "04",
-    icon: Cpu,
     title: "Engineering & Technology",
-    tag: "ENGINEERING",
+    subtitle: "Turning Ideas into Reality",
     description:
-      "Electronics, embedded systems, software development and engineering innovations.",
+      "Engineering, software and hardware solutions that transform technical challenges into practical innovations.",
+    icon: Cpu,
     image:
-      "https://images.unsplash.com/photo-1518770660439-4636190af475?w=1100&q=85"
+      "https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1000&q=85",
+    points: [
+      "Software and AI development",
+      "Hardware and electronics projects",
+      "Engineering design and prototyping",
+    ],
   },
   {
     number: "05",
-    icon: Factory,
     title: "Industrial Solutions",
-    tag: "INDUSTRY 4.0",
+    subtitle: "Innovation for Industries",
     description:
-      "Industrial automation, intelligent machinery and technology-driven industrial systems.",
+      "Customized technology and engineering support for manufacturers, industries and large-scale operations.",
+    icon: Factory,
     image:
-      "https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=1100&q=85"
+      "https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=1000&q=85",
+    points: [
+      "Industrial automation concepts",
+      "Process improvement solutions",
+      "Custom engineering development",
+    ],
   },
   {
     number: "06",
-    icon: Lightbulb,
     title: "Innovation & Commercialisation",
-    tag: "FUTURE INNOVATION",
+    subtitle: "From Concept to Opportunity",
     description:
-      "Prototype development, project support and transforming innovative ideas into practical solutions.",
+      "Support for students, innovators and entrepreneurs to develop, improve and present ideas with real-world potential.",
+    icon: Lightbulb,
     image:
-      "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=1100&q=85"
-  }
+      "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1000&q=85",
+    points: [
+      "Idea development and validation",
+      "Prototype and project support",
+      "Product development guidance",
+    ],
+  },
+];
+
+const divisionDetails = [
+  {
+    title: "Individual Solutions",
+    description:
+      "Personalized technology solutions for individuals, students and professionals.",
+    price: "₹1,000 – ₹20,000+",
+    includes: [
+      "Personal portfolio websites",
+      "Custom digital tools",
+      "Personal productivity solutions",
+      "Project and technical support",
+    ],
+  },
+  {
+    title: "Small Business Solutions",
+    description:
+      "Digital services to help startups and small businesses establish and grow their business.",
+    price: "₹2,000 – ₹35,000+",
+    includes: [
+      "Business websites",
+      "Online presence and branding support",
+      "Business applications",
+      "Digital workflow solutions",
+    ],
+  },
+  {
+    title: "Retail & Commercial Solutions",
+    description:
+      "Technology solutions for shops, supermarkets, retail stores and commercial businesses.",
+    price: "₹3,000 – ₹50,000+",
+    includes: [
+      "Billing systems",
+      "Inventory management",
+      "Retail applications",
+      "Order and customer management",
+    ],
+  },
+  {
+    title: "Engineering & Technology",
+    description:
+      "Software, hardware and engineering development for technical requirements and innovative ideas.",
+    price: "₹3,000 – ₹40,000+",
+    includes: [
+      "Software development",
+      "AI-based solutions",
+      "Hardware prototypes",
+      "Engineering design support",
+    ],
+  },
+  {
+    title: "Industrial Solutions",
+    description:
+      "Customized engineering and technology solutions for manufacturing and industrial requirements.",
+    price: "₹10,000 – ₹1,00,000+",
+    includes: [
+      "Industrial technology concepts",
+      "Automation solutions",
+      "Process improvement",
+      "Custom engineering projects",
+    ],
+  },
+  {
+    title: "Innovation & Commercialisation",
+    description:
+      "Helping innovators and entrepreneurs develop concepts into practical projects and potential products.",
+    price: "₹500 – ₹25,000+",
+    includes: [
+      "Idea development",
+      "Project planning",
+      "Prototype assistance",
+      "Innovation presentation support",
+    ],
+  },
 ];
 
 export default function Divisions() {
   return (
     <section className="divisions-section" id="divisions">
+      <div className="section-container">
+        <div className="section-heading">
+          <span className="section-eyebrow">
+            WHAT WE DO
+          </span>
 
-      <div className="divisions-heading">
-        <div>
-          <div className="section-label">OUR ECOSYSTEM</div>
-
-          <h2 className="section-title">
-            Six Divisions.
-            <span> One Vision.</span>
+          <h2>
+            Our Business <span>Divisions</span>
           </h2>
 
-          <p className="section-description">
-            Connecting people, businesses and industries
-            through six integrated innovation divisions.
+          <p>
+            Six specialized divisions bringing together technology,
+            engineering, business and innovation to solve real-world
+            challenges.
           </p>
         </div>
 
-        <div className="division-count">
-          06 / DIVISIONS
-        </div>
+        <AutoSlider
+          label="MEDHA KRUTHI business divisions"
+          className="division-auto-slider"
+          details={divisionDetails}
+        >
+          {divisions.map((division) => {
+            const Icon = division.icon;
+
+            return (
+              <article
+                className="division-card"
+                key={division.number}
+              >
+                <div className="division-image">
+                  <img
+                    src={division.image}
+                    alt={division.title}
+                    loading="lazy"
+                  />
+
+                  <span className="division-number">
+                    {division.number}
+                  </span>
+                </div>
+
+                <div className="division-content">
+                  <div className="division-icon">
+                    <Icon size={23} />
+                  </div>
+
+                  <span className="division-subtitle">
+                    {division.subtitle}
+                  </span>
+
+                  <h3>{division.title}</h3>
+
+                  <p>{division.description}</p>
+
+                  <ul className="division-points">
+                    {division.points.map((point) => (
+                      <li key={point}>{point}</li>
+                    ))}
+                  </ul>
+
+                  <a
+                    href="#services"
+                    className="division-link"
+                  >
+                    Explore Solutions
+                    <ArrowUpRight size={17} />
+                  </a>
+                </div>
+              </article>
+            );
+          })}
+        </AutoSlider>
+
+        <p className="slider-hint">
+          EXPLORE OUR DIVISIONS · SELECT A CARD FOR DETAILS
+        </p>
       </div>
-
-      <AutoSlider
-        className="division-auto-slider"
-        duration={38}
-        label="MEDHA KRUTHI business divisions"
-      >
-        {divisions.map((division, index) => {
-          const Icon = division.icon;
-
-          return (
-            <motion.article
-              className="division-card"
-              key={division.number}
-              initial={{ opacity: 0, y: 25 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.1 }}
-              transition={{
-                duration: 0.6,
-                delay: index * 0.08
-              }}
-            >
-              <div className="division-image">
-                <img
-                  src={division.image}
-                  alt={division.title}
-                  loading="lazy"
-                />
-
-                <div className="division-image-overlay" />
-
-                <span className="division-number">
-                  {division.number}
-                </span>
-
-                <div className="division-icon">
-                  <Icon size={29} strokeWidth={1.5} />
-                </div>
-
-                <span className="division-image-caption">
-                  MEDHA KRUTHI / INNOVATIONS
-                </span>
-              </div>
-
-              <div className="division-card-content">
-                <div className="division-tag">
-                  {division.tag}
-                </div>
-
-                <h3>{division.title}</h3>
-
-                <p>{division.description}</p>
-
-                <a href="#services" className="division-link">
-                  Explore Solutions
-                  <ArrowUpRight size={17} />
-                </a>
-              </div>
-            </motion.article>
-          );
-        })}
-      </AutoSlider>
-
-      <p className="slider-hint">
-        HOVER TO PAUSE · EXPLORE OUR SIX DIVISIONS
-      </p>
-
     </section>
   );
 }
